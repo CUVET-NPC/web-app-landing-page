@@ -1,13 +1,11 @@
 <!DOCTYPE html>
-<html>
+<html lang="th">
   <head>
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>
-    CUVET NPC Services
-    </title>
+    <title>CUVET NPC Services</title>
 
-    <link rel="stylesheet" href="style.css">
-
+    <!-- stylesheet link to style.css -->
   </head>
 
   <body>
@@ -19,22 +17,29 @@
     <hr>
 
     <div class="notification-1">
-    !!! กรุณาเข้าสู่ระบบด้วย username และ password ของจุฬาฯ (<b>Email จุฬาฯ</b>) !!!<br>
+    !!! กรุณากรอก <b>Email จุฬาฯ</b> ของท่านด้านล่าง แล้วจึงเลือกสถานะการเข้าใช้ !!!<br>
     (นิสิต: <b>StudentID@student.chula.ac.th</b> หรือ บุคลากร: <b>First.L@chula.ac.th</b>)
     </div>
 
-    <div class="button-container">
-      <button id="loginButton">เข้าสู่ระบบ</button>
+    <div class="email-container">
+      <label for="emailInput" class="email-label">Email จุฬาฯ</label>
+      <!-- email input: type="email" id="emailInput"
+           placeholder="StudentID@student.chula.ac.th"
+           autocomplete="email" inputmode="email" spellcheck="false" -->
+      <div id="emailStatus" aria-live="polite"></div>
     </div>
-    
-    <div id="userInfo"></div>
-    
+
     <h1 class="title-1">
     เลือกสถานะการเข้าใช้
     </h1>
-    
+
     <div id="content">
     Loading...
+    </div>
+
+    <div class="incognito-hint">
+    หากเข้าใช้งานไม่ได้ (Access denied) กรุณาลองเปิดหน้านี้ใน <b>โหมดไม่ระบุตัวตน (Incognito)</b>
+    แล้วเข้าสู่ระบบด้วย Email จุฬาฯ เท่านั้น
     </div>
 
     <br><hr>
@@ -50,7 +55,7 @@
       <div class="label">อัคคีภัย/สัตว์เข้าบ้าน</div>
       <div class="colon">:</div>
       <div class="value">199</div>
-    
+
       <div class="label">เจ็บป่วยฉุกเฉิน</div>
       <div class="colon">:</div>
       <div class="value">1699</div>
@@ -59,7 +64,7 @@
     <h1 class="title-1">
       สถานีตำรวจ
     </h1>
-    
+
     <div class="card-1">
       <div class="label">สถานีตำรวจภูธร นครปฐม</div>
       <div class="colon">:</div>
@@ -69,7 +74,7 @@
     <h1 class="title-1">
       โรงพยาบาลใกล้เคียง
     </h1>
-    
+
     <div class="card-1">
       <div class="label">รพ.นครปฐม</div>
       <div class="colon">:</div>
@@ -78,7 +83,7 @@
       <div class="label">รพ.เทพากร</div>
       <div class="colon">:</div>
       <div class="value">034-212718 ถึง 25</div>
-    
+
       <div class="label">รพ.กรุงเทพคริสเตียน</div>
       <div class="colon">:</div>
       <div class="value">034-270080</div>
@@ -86,7 +91,6 @@
       <div class="label">รพ.กรุงเทพสนามจันทร์</div>
       <div class="colon">:</div>
       <div class="value">034-219600</div>
-      
     </div><br>
 
     <div class="emergency-note">
@@ -94,9 +98,6 @@
       คณะกรรมการด้านความปลอดภัย อาชีวอนามัยและสิ่งแวดล้อม
     </div>
 
-    <script type="module" src="script.js"></script>
-
-
+    <!-- script tag loading script.js (no type="module") -->
   </body>
-
 </html>
