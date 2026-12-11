@@ -12,7 +12,7 @@ const CATEGORIES = [
   {
     title: "บุคลากร",
     description: "Staff",
-    url: "https://script.google.com/a/macros/chula.ac.th/s/AKfycbxzB1fI0OhO0mUJykAu6CO6qi4jtJlHFhKRACYgwn01lznIrMcWcippyIu-5e_CjJTt0g/exec",
+    url: "https://script.google.com/a/macros/chula.ac.th/s/AKfycbz5kD9m7xjTBn2M3OKbI5kaQRapd-X-oP1QdRO25ilwNq0zwnyT4dhhvxRTB-CQluWb/exec",
     enabled: true
   },
   {
