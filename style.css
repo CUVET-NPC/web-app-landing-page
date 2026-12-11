@@ -69,32 +69,66 @@ h2 {
   color:#555;
 }
 
-button{
-  display:block;
-  margin:24px auto 0 auto;
-  
-  padding:12px;
-  font-size:16px;
-  border:none;
-  border-radius:6px;
-  background:#1976d2;
-  color:white;
-  cursor:pointer;
-  font-family:Arial,sans-serif;
-  font-weight:bold;
-  text-align:center;
-}
-
-.button-container {
+/* Email field */
+.email-container {
   display:flex;
-  justify-content:center;
+  flex-direction:column;
+  align-items:center;
   margin-top:24px;
 }
 
-#userInfo {
-  margin-top:12px;
-  text-align:center;
+.email-label {
   font-size:16px;
+  font-weight:bold;
+  margin-bottom:8px;
+}
+
+#emailInput {
+  width:100%;
+  max-width:360px;
+  box-sizing:border-box;
+  padding:12px;
+  font-size:16px;
+  font-family:Arial,sans-serif;
+  border:2px solid #999;
+  border-radius:6px;
+  text-align:center;
+}
+
+#emailInput:focus {
+  outline:none;
+  border-color:#1976d2;
+}
+
+#emailInput.valid {
+  border-color:#2e7d32;
+}
+
+#emailInput.invalid {
+  border-color:red;
+}
+
+#emailStatus {
+  margin-top:8px;
+  min-height:20px;
+  text-align:center;
+  font-size:14px;
+  font-style:italic;
+}
+
+.status-ok {
+  color:#2e7d32;
+}
+
+.status-error {
+  color:red;
+}
+
+.incognito-hint {
+  text-align:center;
+  margin:20px auto 0 auto;
+  max-width:600px;
+  font-size:14px;
   color:#555;
   font-style:italic;
 }
@@ -140,13 +174,13 @@ button{
     margin:0px 10px;
   }
 
-  .button-container{
+  .email-container {
     margin-top:10px;
     margin-bottom:15px;
   }
 
   .title-1 {
-    font-size:20px; 
+    font-size:20px;
   }
 
   .card {
@@ -161,7 +195,11 @@ button{
     margin: 0;
   }
 
+  .incognito-hint {
+    font-size:12px;
+  }
+
   .emergency-note{
-    font-size:0.75rem
-  
+    font-size:0.75rem;
+  }
 }
